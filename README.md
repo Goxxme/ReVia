@@ -2,7 +2,7 @@
 
 Via Browser with profiles and cookie import. Use many accounts in one lightweight browser.
 
-**[Download ReVia 1.0](https://github.com/Goxxme/Via-Seasons/releases/download/v1.0/ReVia_1.0.apk)**
+**[Download ReVia 1.0](https://github.com/Goxxme/ReVia/releases/download/v1.0/ReVia_1.0.apk)**
 
 ## Screenshots
 
