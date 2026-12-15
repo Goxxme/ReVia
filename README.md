@@ -1,59 +1,52 @@
-# Via Seasons
+# ReVia
 
-**One browser. Four separate sessions. Four different accounts at the same time.**
+Via Browser with profiles and cookie import. Use many accounts in one lightweight browser.
 
-Via Seasons is a lightweight Android browser based on Via Browser, with one big new feature added: a **4-session system**. Everything you love about Via stays exactly the same — only the session system is new.
+**[Download ReVia 1.0](https://github.com/Goxxme/Via-Seasons/releases/download/v1.0/ReVia_1.0.apk)**
 
-[![Download Via Seasons 1.0](https://img.shields.io/badge/Download-Via_Seasons_1.0-brightgreen?style=for-the-badge)](https://github.com/Goxxme/Via-Seasons/releases/download/v1.0/Via_Seasons_1.0.apk)
+## Screenshots
 
-**Direct download:** https://github.com/Goxxme/Via-Seasons/releases/download/v1.0/Via_Seasons_1.0.apk
+| Toolbar | Profiles |
+|---|---|
+| ![Toolbar](screenshots/toolbar.png) | ![Profiles](screenshots/profiles.png) |
+| Cookie and profile buttons in the bottom bar | Main profile, add up to 10 profiles |
 
----
+| Import Cookie | Homepage Search |
+|---|---|
+| ![Import Cookie](screenshots/import-cookie.png) | ![Homepage Search](screenshots/homepage-search.png) |
+| Paste a cookie, apply, stay logged in | Type directly in the homepage box |
 
-## The new feature: 4 separate sessions
+## Bottom Bar Buttons
 
-Normal browsers keep only one login per website. Via Seasons gives you **Session 1, Session 2, Session 3 and Session 4** — and each session is completely separate:
+| Cookie | Profile | Home | Tabs | Menu |
+|---|---|---|---|---|
+| Import cookie | Switch profile | Go home | Open tabs | Browser menu |
 
-- **Separate logins** — stay signed in to 4 different accounts on the same website at the same time, for example 4 Facebook accounts or 4 Gmail accounts
-- **Separate cookies and site data** — what you do in one session does not affect the others
-- **No logout, no switching apps** — just shift the session and keep browsing
+## Features
 
-### How to switch sessions
+- **Profiles** — Main plus your own profiles, up to 10. Each profile keeps separate logins, cookies and site data.
+- **Import Cookie** — open a site, tap the cookie button, paste the cookie, Apply. The page reloads logged in and fits your phone screen, even with a PC cookie.
+- **Homepage typing** — type directly in the middle search box.
+- **Auto update** — when a new version is released here, ReVia asks before updating. Say No and it asks again after 7 days.
+- **Lightweight** — small size, fast, clean Via interface.
 
-- **Tap the Home icon** in the bottom bar → a small popup shows Session 1–4 → tap the session you want
-- **Long-press the Home icon** → goes Home, exactly like the original Via
-- The current session is marked in the popup
+## Original Via vs ReVia
 
-## More good things
+|  | Original Via | ReVia |
+|---|---|---|
+| Profiles | One account per site | Up to 10 profiles, separate logins |
+| Cookie import | Not available | One tap from the bottom bar |
+| Homepage box | Opens the address bar | Type directly in the box |
+| Updates | Play Store | Update prompt from GitHub releases |
+| Size and speed | Lightweight | Same lightweight Via base |
 
-- **Everything stays Via** — same fast, light and clean browser, nothing else changed
-- **One recents card** — switching sessions never looks like opening another app
-- **Installs beside the original Via** — you do not need to uninstall Via to use Via Seasons
-- **Shared settings, bookmarks and history** — set up once, use in every session
-- **Small size** — only about 4.5 MB
+## Install
 
-## Download and install
+1. Download ReVia_1.0.apk from the link above.
+2. Install it. It installs beside original Via, nothing is replaced.
+3. Android 9 or newer is needed for separate profile data.
 
-1. Tap the **Download** button above, or open the [Releases page](https://github.com/Goxxme/Via-Seasons/releases/latest)
-2. Download `Via_Seasons_1.0.apk`
-3. Open the file and tap **Install** (allow "install unknown apps" if Android asks)
+## Credit
 
-## Requirements
-
-- **Android 9 or above** is needed for the sessions to stay fully separate
-- Links opened from other apps open in Session 1
-
-## Version
-
-- **Via Seasons 1.0** — first public release
-- Based on Via Browser 7.6.1
-
----
-
-### Goxme
-
-**Moded By: [@Goxxme](https://t.me/Goxxme)**
-
-Questions or feedback? Message me on Telegram: https://t.me/Goxxme
-
-*Via Seasons is an unofficial modified build and is not affiliated with the original Via Browser developer.*
+Moded By: **Goxme**
+Telegram: https://t.me/Goxxme
