@@ -51,4 +51,4 @@ Telegram: https://t.me/Goxxme
 
 ## Disclaimer
 
-ReVia is an unofficial, modified version of the Via browser. It is not developed by, affiliated with, or endorsed by Via or its developers. All original rights belong to their respective owners. Use at your own risk.
+ReVia is an unofficial, modified version of the Via browser. It is not developed by, affiliated with, or endorsed by Via or its developers. All original rights belong to their respective owners.
