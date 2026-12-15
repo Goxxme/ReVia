@@ -25,10 +25,8 @@ Via Browser with profiles and cookie import. Use many accounts in one lightweigh
 ## Features
 
 - **Profiles** — Main plus your own profiles, up to 10. Each profile keeps separate logins, cookies and site data.
-- **Import Cookie** — open a site, tap the cookie button, paste the cookie, Apply. The page reloads logged in and fits your phone screen, even with a PC cookie.
+- **Import Cookie** — open a site, tap the cookie button, paste the cookie, Apply.
 - **Homepage typing** — type directly in the middle search box.
-- **Auto update** — when a new version is released here, ReVia asks before updating. Say No and it asks again after 7 days.
-- **Lightweight** — small size, fast, clean Via interface.
 
 ## Original Via vs ReVia
 
