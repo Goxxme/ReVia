@@ -2,7 +2,7 @@
 
 Via Browser with profiles and cookie import. Use many accounts in one lightweight browser.
 
-**[Download ReVia 1.1](https://github.com/Goxxme/ReVia/releases/download/v1.1/ReVia_1.1.apk)**
+**[Download ReVia 1.0](https://github.com/Goxxme/ReVia/releases/download/v1.0/ReVia_1.0.apk)**
 
 ## Screenshots
 
@@ -16,11 +16,6 @@ Via Browser with profiles and cookie import. Use many accounts in one lightweigh
 | ![Import Cookie](screenshots/import-cookie.png) | ![Homepage Search](screenshots/homepage-search.png) |
 | Paste a cookie, apply, stay logged in | Type directly in the homepage box |
 
-| Media Downloader |
-|---|
-| ![Media Downloader](screenshots/media-downloader.png) |
-| Download button appears on video pages |
-
 ## Bottom Bar Buttons
 
 | Cookie | Profile | Home | Tabs | Menu |
@@ -32,7 +27,6 @@ Via Browser with profiles and cookie import. Use many accounts in one lightweigh
 - **Profiles** — Main plus your own profiles, up to 10. Each profile keeps separate logins, cookies and site data.
 - **Import Cookie** — open a site, tap the cookie button, paste the cookie, Apply.
 - **Homepage typing** — type directly in the middle search box.
-- **Media Downloader** — download videos from websites. Tap the floating button, choose quality, download. On/Off in Settings > ReVia > Media Downloader. YouTube is not supported.
 
 ## Original Via vs ReVia
 
@@ -41,13 +35,12 @@ Via Browser with profiles and cookie import. Use many accounts in one lightweigh
 | Profiles | One account per site | Up to 10 profiles, separate logins |
 | Cookie import | Not available | One tap from the bottom bar |
 | Homepage box | Opens the address bar | Type directly in the box |
-| Video download | Not available | Media Downloader with quality choice |
 | Updates | Play Store | Update prompt from GitHub releases |
 | Size and speed | Lightweight | Same lightweight Via base |
 
 ## Install
 
-1. Download ReVia_1.1.apk from the link above.
+1. Download ReVia_1.0.apk from the link above.
 2. Install it. It installs beside original Via, nothing is replaced.
 3. Android 9 or newer is needed for separate profile data.
 
