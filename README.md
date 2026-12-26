@@ -17,4 +17,4 @@ Current version: **1.0**
 
 ## Screenshots
 
-![Homepage](screenshots/homepage.jpg) ![Profiles](screenshots/profiles.jpg) ![Import Cookie](screenshots/import-cookie.jpg)
+<p align="center"><img src="screenshots/homepage.jpg" width="32%" alt="Homepage"> <img src="screenshots/profiles.jpg" width="32%" alt="Profiles"> <img src="screenshots/import-cookie.jpg" width="32%" alt="Import Cookie"></p>
